@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prudent Consultancy - GST compliance and consultancy services in Kolkata for businesses, professionals, sole proprietors, startups and service providers.">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>Prudent Consultancy | GST Compliance & Consultancy for Businesses</title>
+  <style>
+    :root{
+      --navy:#0b1f3a;
+      --navy2:#12345a;
+      --gold:#c9a45c;
+      --cream:#f7f5ef;
+      --white:#fff;
+      --text:#263447;
+      --muted:#6d7785;
+      --line:#e7e9ed;
+      --shadow:0 18px 50px rgba(11,31,58,.10);
+      --radius:18px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);line-height:1.65;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1140px,92%);margin:auto}
+    .topbar{background:var(--navy);color:#dfe7f1;font-size:13px;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:20px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(231,233,237,.8)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:20px;border:1px solid #244566}
+    .brand strong{display:block;font-size:18px;color:var(--navy);letter-spacing:.2px}
+    .brand span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted)}
+    nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:#34445a}
+    nav a:hover{color:var(--gold)}
+    .nav-cta{background:var(--navy);color:#fff!important;padding:11px 17px;border-radius:10px}
+    .menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+    .hero{background:radial-gradient(circle at 85% 15%,rgba(201,164,92,.16),transparent 28%),linear-gradient(135deg,#f7f5ef 0%,#fff 58%);padding:92px 0 84px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#80652e;background:#f2ead8;border:1px solid #eadcba;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    h1{font-size:clamp(42px,5vw,67px);line-height:1.05;color:var(--navy);letter-spacing:-2.2px;margin:22px 0}
+    h1 em{font-style:normal;color:#9b7935}
+    .hero p{font-size:18px;color:#586576;max-width:630px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 21px;border-radius:11px;font-weight:750;font-size:14px;border:1px solid transparent;transition:.2s}
+    .btn-primary{background:var(--navy);color:#fff;box-shadow:0 10px 25px rgba(11,31,58,.16)}
+    .btn-primary:hover{transform:translateY(-2px);background:#163c64}
+    .btn-outline{border-color:#ccd4de;color:var(--navy);background:#fff}
+    .btn-outline:hover{border-color:var(--gold)}
+    .hero-note{margin-top:20px;font-size:12px;color:#7d8794}
+    .hero-card{position:relative}
+    .document-card{background:var(--navy);border-radius:24px;padding:30px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .document-card:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-70px;top:-80px;border:1px solid rgba(201,164,92,.35)}
+    .mini-label{font-size:11px;text-transform:uppercase;letter-spacing:1.7px;color:#bfcbd9}
+    .document-card h3{font-size:28px;margin:12px 0 22px}
+    .check{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#e5ebf3}
+    .check b{color:var(--gold);font-size:18px;line-height:1}
+    .badge{display:inline-block;margin-top:24px;background:rgba(201,164,92,.13);border:1px solid rgba(201,164,92,.35);color:#e8d39d;border-radius:9px;padding:9px 11px;font-size:12px}
+    section{padding:88px 0}
+    .section-head{max-width:700px;margin-bottom:42px}
+    .kicker{color:#9b7935;text-transform:uppercase;letter-spacing:1.7px;font-size:12px;font-weight:850}
+    h2{font-size:38px;line-height:1.15;color:var(--navy);letter-spacing:-1px;margin:9px 0 13px}
+    .section-head p{color:var(--muted)}
+    .services{background:#fbfbfa}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{padding:27px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.2s}
+    .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ded3b8}
+    .icon{width:43px;height:43px;border-radius:12px;background:#f4ecdb;color:#8c6b2f;display:grid;place-items:center;font-weight:850;margin-bottom:19px}
+    .service h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+    .service p{font-size:14px;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+    .about-box{background:var(--navy);color:#fff;border-radius:24px;padding:35px}
+    .about-box .big{font-size:54px;color:var(--gold);font-weight:850;line-height:1}
+    .about-box p{color:#d7e0eb;margin-top:15px;font-size:14px}
+    .about-list{margin-top:25px;display:grid;gap:12px}
+    .about-list div{display:flex;gap:10px;font-size:14px;color:#e9eef5}
+    .about-list span{color:var(--gold);font-weight:900}
+    .copy p{color:#667282;margin:14px 0}
+    .copy strong{color:var(--navy)}
+    .features{background:var(--cream)}
+    .feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .feature{background:#fff;border-radius:16px;padding:24px;border:1px solid #ece8dd}
+    .feature h3{color:var(--navy);font-size:15px;margin:10px 0 5px}
+    .feature p{font-size:13px;color:var(--muted)}
+    .audience{padding-top:0}
+    .audience-grid{display:flex;flex-wrap:wrap;gap:11px}
+    .pill{padding:12px 16px;border:1px solid var(--line);border-radius:999px;color:#445266;background:#fff;font-size:13px;font-weight:650}
+    .cta{padding:0 0 88px}
+    .cta-box{background:linear-gradient(120deg,var(--navy),#173e66);border-radius:24px;padding:45px 50px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden}
+    .cta-box h2{color:#fff;margin:5px 0 7px;font-size:31px}
+    .cta-box p{color:#d8e2ed;font-size:14px}
+    .cta-box .btn{background:#fff;color:var(--navy)}
+    .contact{background:#fbfbfa}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+    .contact-row{display:flex;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}
+    .contact-row:last-child{border-bottom:0}
+    .contact-icon{width:40px;height:40px;border-radius:10px;background:#f4ecdb;color:#8c6b2f;display:grid;place-items:center;flex:none}
+    .contact-row small{display:block;color:#8993a0;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+    .contact-row strong{display:block;color:var(--navy);font-size:14px;margin-top:3px}
+    .map{min-height:100%;background:#eef1f4;border-radius:20px;display:grid;place-items:center;text-align:center;padding:35px;border:1px solid var(--line)}
+    .map strong{display:block;color:var(--navy);font-size:20px;margin-bottom:8px}
+    .map p{color:var(--muted);font-size:14px}
+    footer{background:#08182d;color:#b9c5d3;padding:35px 0 22px}
+    .footer-grid{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}
+    footer strong{color:#fff}
+    footer p{font-size:12px;max-width:620px;margin-top:8px}
+    .copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:25px;padding-top:18px;font-size:11px;color:#8795a7}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:30;background:#168c4a;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.2);font-size:18px}
+    @media(max-width:850px){
+      nav{display:none}.menu{display:block}
+      .hero{padding:65px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-grid{gap:40px}.grid{grid-template-columns:1fr 1fr}.feature-grid{grid-template-columns:1fr 1fr}
+      .cta-box{flex-direction:column;align-items:flex-start;padding:35px}
+    }
+    @media(max-width:560px){
+      .topbar .container{justify-content:center}.topbar .container span:first-child{display:none}
+      .nav{height:68px}.grid,.feature-grid{grid-template-columns:1fr}
+      section{padding:65px 0}h1{font-size:43px}.hero p{font-size:16px}
+      .cta{padding-bottom:65px}.cta-box{padding:30px 25px}
+      h2{font-size:31px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container"><span>GST Compliance & Consultancy</span><span>📞 9051171391</span></div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Prudent Consultancy home">
+        <div class="logo">P</div>
+        <div><strong>Prudent Consultancy</strong><span>GST • Compliance • Support</span></div>
+      </a>
+      <nav>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#why-us">Why Us</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://wa.me/919051171391?text=Hello%20Prudent%20Consultancy%2C%20I%20would%20like%20to%20know%20about%20your%20GST%20services." target="_blank">WhatsApp Us</a>
+      </nav>
+      <button class="menu" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Professional GST Support</div>
+          <h1>GST compliance, handled with <em>clarity.</em></h1>
+          <p>Prudent Consultancy provides practical GST compliance and consultancy support for businesses, professionals, sole proprietors, startups and service providers across different industries.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wa.me/919051171391?text=Hello%20Prudent%20Consultancy%2C%20I%20need%20GST%20assistance." target="_blank">Get GST Assistance →</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+          <div class="hero-note">Serving clients from Kolkata • Personalised support • Compliance-focused</div>
+        </div>
+        <div class="hero-card">
+          <div class="document-card">
+            <div class="mini-label">Our approach</div>
+            <h3>Simple. Timely. Professional.</h3>
+            <div class="check"><b>✓</b><span>Periodic GST filing support and compliance review</span></div>
+            <div class="check"><b>✓</b><span>GSTR-2B and ITC-focused reconciliation support</span></div>
+            <div class="check"><b>✓</b><span>Specialised understanding of MFD business workflows</span></div>
+            <div class="check"><b>✓</b><span>Direct communication and practical guidance</span></div>
+            <div class="badge">Built for growing professionals & businesses</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Our Services</div>
+          <h2>GST services designed around your business.</h2>
+          <p>Choose the support you need, from regular return filing to reconciliation and compliance assistance.</p>
+        </div>
+        <div class="grid">
+          <article class="service"><div class="icon">01</div><h3>GSTR-1 Filing</h3><p>Assistance with outward-supply reporting and periodic GSTR-1 compliance.</p></article>
+          <article class="service"><div class="icon">02</div><h3>GSTR-3B Filing</h3><p>Periodic summary return filing support with attention to tax liability and eligible ITC.</p></article>
+          <article class="service"><div class="icon">03</div><h3>GSTR-2B Reconciliation</h3><p>Review and reconciliation support to help identify invoice and ITC mismatches.</p></article>
+          <article class="service"><div class="icon">04</div><h3>ITC Review</h3><p>Practical assistance in reviewing purchase-related credits and supporting records.</p></article>
+          <article class="service"><div class="icon">05</div><h3>GST Registration Assistance</h3><p>Guidance and documentation support for eligible businesses requiring GST registration.</p></article>
+          <article class="service"><div class="icon">06</div><h3>GST Compliance Support</h3><p>Ongoing compliance assistance, record review and coordination for regular GST requirements.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-box">
+          <div class="big">Prudent.</div>
+          <p>A professional, practical approach to GST compliance—focused on helping clients understand what needs to be done and when.</p>
+          <div class="about-list">
+            <div><span>✓</span> Clear communication</div>
+            <div><span>✓</span> Structured compliance support</div>
+            <div><span>✓</span> Business-specific attention</div>
+            <div><span>✓</span> Kolkata-based service</div>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="kicker">About Prudent Consultancy</div>
+          <h2>Professional support without the complexity.</h2>
+          <p><strong>Prudent Consultancy</strong> is a GST compliance and consultancy service based in Kolkata. We aim to make recurring GST requirements easier to manage through organised filing support, reconciliation and practical guidance.</p>
+          <p>Our services are designed for <strong>businesses and professionals across different industries</strong> who want a straightforward approach to their GST compliance workflow.</p>
+          <p>We believe good compliance begins with accurate information, timely action and clear communication.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="why-us">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Why Choose Us</div>
+          <h2>A dependable compliance partner for your routine GST needs.</h2>
+        </div>
+        <div class="feature-grid">
+          <div class="feature"><div class="icon">✓</div><h3>Personalised Support</h3><p>Support tailored to your business and filing requirements.</p></div>
+          <div class="feature"><div class="icon">◷</div><h3>Timely Workflow</h3><p>Organised information collection and filing follow-up.</p></div>
+          <div class="feature"><div class="icon">↗</div><h3>Practical Guidance</h3><p>Clear explanations instead of unnecessary technical jargon.</p></div>
+          <div class="feature"><div class="icon">◆</div><h3>Professional Approach</h3><p>Confidential, structured and documentation-focused service.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Who We Serve</div>
+          <h2>GST support for businesses across industries.</h2>
+        </div>
+        <div class="audience-grid">
+          <span class="pill">Retail & Trading</span>
+          <span class="pill">Service Businesses</span>
+          <span class="pill">Manufacturers</span>
+          <span class="pill">Startups</span>
+          <span class="pill">Sole Proprietors</span>
+          <span class="pill">Freelancers</span>
+          <span class="pill">Professionals</span>
+          <span class="pill">Mutual Fund Distributors</span>
+          <span class="pill">Small & Growing Businesses</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-box">
+          <div><div class="kicker">Need GST assistance?</div><h2>Let's make your compliance workflow simpler.</h2><p>Send us a message with your requirement and we'll guide you on the next step.</p></div>
+          <a class="btn" href="https://wa.me/919051171391?text=Hello%20Prudent%20Consultancy%2C%20I%20would%20like%20to%20discuss%20my%20GST%20requirement." target="_blank">Chat on WhatsApp →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Contact</div>
+          <h2>Start with a conversation.</h2>
+          <p>Tell us what you need help with and we'll take it from there.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row"><div class="contact-icon">☎</div><div><small>Mobile</small><strong><a href="tel:+919051171391">9051171391</a></strong></div></div>
+            <div class="contact-row"><div class="contact-icon">⌖</div><div><small>Office</small><strong>Commerce House, 2A, G. C. Avenue, 1st Floor,<br>Kolkata - 700013, West Bengal</strong></div></div>
+            <div class="contact-row"><div class="contact-icon">W</div><div><small>WhatsApp</small><strong><a href="https://wa.me/919051171391" target="_blank">Message Prudent Consultancy</a></strong></div></div>
+          </div>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=Commerce%20House%2C%202A%2C%20G.%20C.%20Avenue%2C%20Kolkata%20700013" target="_blank">
+            <div><strong>Commerce House</strong><p>2A, G. C. Avenue, 1st Floor<br>Kolkata - 700013, West Bengal</p><br><span class="btn btn-outline">Open in Google Maps →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><strong>Prudent Consultancy</strong><p>GST Compliance & Consultancy • Kolkata</p></div>
+        
+      </div>
+      <div class="copyright">© <span id="year"></span> Prudent Consultancy. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919051171391?text=Hello%20Prudent%20Consultancy%2C%20I%20need%20GST%20assistance." target="_blank" aria-label="WhatsApp Prudent Consultancy">W</a>
+
+  <script>
+    function toggleMenu(){
+      const nav=document.querySelector('nav');
+      nav.style.display = nav.style.display==='flex' ? 'none' : 'flex';
+      nav.style.position='absolute'; nav.style.top='68px'; nav.style.left='0'; nav.style.right='0';
+      nav.style.padding='18px 5%'; nav.style.background='#fff'; nav.style.flexDirection='column'; nav.style.alignItems='flex-start';
+      nav.style.boxShadow='0 12px 25px rgba(0,0,0,.08)';
+    }
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
